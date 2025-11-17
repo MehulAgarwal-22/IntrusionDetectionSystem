@@ -1,0 +1,7 @@
+tk
+scapy
+psutil
+requests
+numpy
+pandas
+scikit-learn

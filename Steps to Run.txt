@@ -1,0 +1,10 @@
+Simply, go to main.py
+and run it
+allow administrator access
+and the dashboard will open.
+
+Click on Start Monitoring to start capturing data packets.
+
+Click on Train Model(after few minutes)
+
+Click on IPS checkboxes to start IPS mode and their functions.
